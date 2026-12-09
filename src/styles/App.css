@@ -1855,3 +1855,231 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* ========== ON-DEVICE APP ADDITIONS ========== */
+
+.nav-link.active {
+  background: #eef2ff;
+  color: #667eea;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+  transform: none;
+}
+
+.upload-options {
+  margin-top: 20px;
+}
+
+.upload-options .btn-secondary {
+  margin-left: 0;
+}
+
+.sample-images {
+  margin-top: 25px;
+  text-align: center;
+  color: #718096;
+}
+
+.sample-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.sample-thumb {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  padding: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #4a5568;
+}
+
+.sample-thumb:hover {
+  border-color: #667eea;
+}
+
+.sample-thumb img {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.model-status {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #718096;
+  text-align: center;
+}
+
+.model-status-error {
+  color: #c53030;
+}
+
+.food-chooser {
+  margin-top: 15px;
+  text-align: left;
+}
+
+button.prediction-item {
+  width: 100%;
+  border-top: none;
+  border-right: none;
+  border-bottom: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+button.prediction-item:hover,
+.prediction-item.selected {
+  border-left-color: #667eea;
+  background: #eef2ff;
+}
+
+.food-select {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 12px;
+  font-size: 0.95rem;
+  color: #4a5568;
+}
+
+.food-select select {
+  padding: 10px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+details.top-predictions summary {
+  cursor: pointer;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.diet-warnings {
+  background: #fff5f5;
+  border: 2px solid #feb2b2;
+  border-radius: 12px;
+  padding: 15px 20px;
+  color: #9b2c2c;
+}
+
+.diet-warnings p + p {
+  margin-top: 6px;
+}
+
+.portion-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.portion-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 10px 14px;
+  background: white;
+  border: 2px solid #fbd38d;
+  border-radius: 10px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.portion-option.selected {
+  border-color: #dd6b20;
+  background: #feebc8;
+}
+
+.portion-desc {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.portion-grams {
+  font-size: 0.85rem;
+  color: #718096;
+}
+
+.portion-slider {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 18px;
+  color: #4a5568;
+}
+
+.portion-slider input {
+  width: 100%;
+  accent-color: #dd6b20;
+}
+
+.portion-note,
+.data-source {
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: #718096;
+}
+
+.results-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.results-actions .btn-secondary {
+  margin-left: 0;
+}
+
+.btn-delete-meal {
+  background: none;
+  border: none;
+  color: #a0aec0;
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.btn-delete-meal:hover {
+  color: #e53e3e;
+}
+
+.privacy-note {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #718096;
+}
+
+.btn-link {
+  background: none;
+  border: none;
+  color: #c53030;
+  text-decoration: underline;
+  cursor: pointer;
+  font: inherit;
+}
+
+@media (max-width: 600px) {
+  .app-main {
+    padding: 20px 16px;
+  }
+
+  .nutrition-table th,
+  .nutrition-table td {
+    padding: 8px 6px;
+    font-size: 0.9rem;
+  }
+}

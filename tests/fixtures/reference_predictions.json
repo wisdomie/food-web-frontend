@@ -1,0 +1,200 @@
+{
+  "burger.jpg": [
+    {
+      "class": "hamburger",
+      "confidence": 99.99
+    },
+    {
+      "class": "falafel",
+      "confidence": 0.01
+    },
+    {
+      "class": "club_sandwich",
+      "confidence": 0.0
+    },
+    {
+      "class": "caprese_salad",
+      "confidence": 0.0
+    },
+    {
+      "class": "grilled_cheese_sandwich",
+      "confidence": 0.0
+    }
+  ],
+  "cheesecake.jpg": [
+    {
+      "class": "cheesecake",
+      "confidence": 100.0
+    },
+    {
+      "class": "cannoli",
+      "confidence": 0.0
+    },
+    {
+      "class": "strawberry_shortcake",
+      "confidence": 0.0
+    },
+    {
+      "class": "chocolate_cake",
+      "confidence": 0.0
+    },
+    {
+      "class": "pancakes",
+      "confidence": 0.0
+    }
+  ],
+  "chicken.jpg": [
+    {
+      "class": "grilled_salmon",
+      "confidence": 100.0
+    },
+    {
+      "class": "pork_chop",
+      "confidence": 0.0
+    },
+    {
+      "class": "caesar_salad",
+      "confidence": 0.0
+    },
+    {
+      "class": "hummus",
+      "confidence": 0.0
+    },
+    {
+      "class": "scallops",
+      "confidence": 0.0
+    }
+  ],
+  "friedrice.jpg": [
+    {
+      "class": "fried_rice",
+      "confidence": 100.0
+    },
+    {
+      "class": "risotto",
+      "confidence": 0.0
+    },
+    {
+      "class": "paella",
+      "confidence": 0.0
+    },
+    {
+      "class": "huevos_rancheros",
+      "confidence": 0.0
+    },
+    {
+      "class": "carrot_cake",
+      "confidence": 0.0
+    }
+  ],
+  "pizza.jpg": [
+    {
+      "class": "pizza",
+      "confidence": 99.95
+    },
+    {
+      "class": "chicken_quesadilla",
+      "confidence": 0.04
+    },
+    {
+      "class": "lasagna",
+      "confidence": 0.0
+    },
+    {
+      "class": "paella",
+      "confidence": 0.0
+    },
+    {
+      "class": "garlic_bread",
+      "confidence": 0.0
+    }
+  ],
+  "plov.jpg": [
+    {
+      "class": "fried_rice",
+      "confidence": 99.76
+    },
+    {
+      "class": "bibimbap",
+      "confidence": 0.18
+    },
+    {
+      "class": "risotto",
+      "confidence": 0.04
+    },
+    {
+      "class": "pad_thai",
+      "confidence": 0.0
+    },
+    {
+      "class": "chocolate_cake",
+      "confidence": 0.0
+    }
+  ],
+  "salad.jpg": [
+    {
+      "class": "greek_salad",
+      "confidence": 100.0
+    },
+    {
+      "class": "beet_salad",
+      "confidence": 0.0
+    },
+    {
+      "class": "caesar_salad",
+      "confidence": 0.0
+    },
+    {
+      "class": "caprese_salad",
+      "confidence": 0.0
+    },
+    {
+      "class": "seaweed_salad",
+      "confidence": 0.0
+    }
+  ],
+  "salmon.jpg": [
+    {
+      "class": "grilled_salmon",
+      "confidence": 99.96
+    },
+    {
+      "class": "cannoli",
+      "confidence": 0.04
+    },
+    {
+      "class": "grilled_cheese_sandwich",
+      "confidence": 0.0
+    },
+    {
+      "class": "garlic_bread",
+      "confidence": 0.0
+    },
+    {
+      "class": "baklava",
+      "confidence": 0.0
+    }
+  ],
+  "salmon1.jpg": [
+    {
+      "class": "grilled_salmon",
+      "confidence": 99.98
+    },
+    {
+      "class": "baby_back_ribs",
+      "confidence": 0.01
+    },
+    {
+      "class": "grilled_cheese_sandwich",
+      "confidence": 0.01
+    },
+    {
+      "class": "steak",
+      "confidence": 0.0
+    },
+    {
+      "class": "peking_duck",
+      "confidence": 0.0
+    }
+  ]
+}
