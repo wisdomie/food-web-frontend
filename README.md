@@ -15,19 +15,29 @@ notebooks.
 
 ## Features
 
-- **Analyse:** drag-and-drop, file picker, phone camera or sample images. Top-5
-  predictions; when the model is under 50% confident you confirm the food from
-  the top 5 or the full list of 101.
-- **Portion size:** USDA household measures (e.g. "1 slice") or a grams slider;
-  nutrition scales to the portion.
-- **Healthiness score:** NHS traffic-light-based score from notebook 05, with
-  the penalty/bonus breakdown.
-- **Advice & alternatives:** rule-based, personalised with your profile's goals,
-  dietary restrictions, allergies and calorie target.
-- **Diet Advisor chat:** rule-based keyword router (as in notebook 05) answering
-  nutrition, healthiness, portion and alternatives questions about your last
-  analysed food or any of the 101 foods, plus daily/weekly progress and meal ideas.
-- **History:** today's meals and a 7-day summary.
+- **Scan:** camera-first capture (phone camera, upload, drag-and-drop or sample
+  images). Choosing a photo starts the scan straight away, with a viewfinder
+  animation that ticks off the real pipeline steps.
+- **Review & adjust before logging:** the dish name with its match confidence and
+  a "Not right?" picker (top 5 or all 101 foods). Below 50% confidence you're
+  asked to confirm. Portion presets from USDA household measures, plus a slider.
+- **Results:** calorie hero, protein/carbs/fat cards with % of reference intake,
+  a health score with "what hurts / what helps" factors (NHS-based scoring from
+  notebook 05), a UK front-of-pack traffic-light label, coach's notes, healthier
+  swaps and full nutrition facts.
+- **Personalised:** goals, dietary restrictions, allergies and calorie target
+  drive warnings, advice and meal ideas.
+- **Today:** calorie ring against your target, macro meters, meals with photo
+  thumbnails, a logging streak and a 7-day chart (with a table view).
+- **Diet Advisor:** rule-based chat (keyword routing as in notebook 05) about your
+  last scan, any of the 101 foods, your day and week, and meal ideas.
+- **Design:** mobile-first with a bottom tab bar on phones; light and dark themes;
+  self-hosted fonts (Gloock, Bricolage Grotesque); colour-blind-checked macro
+  colours, and status colours always paired with text labels.
+
+Design patterns were informed by leading food-scanning and nutrition apps
+(camera-first logging, an engaging scan state, review-before-log, explained
+health scores, daily rings and streaks).
 
 No OpenAI or other external APIs are used at runtime.
 

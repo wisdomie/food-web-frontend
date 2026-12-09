@@ -8,10 +8,10 @@
  */
 
 // Where penalties begin (NHS "medium" start)
-const MEDIUM_START = { calories: 100, fat: 3.0, sugar: 5.0, sodium: 120 };
+export const MEDIUM_START = { calories: 100, fat: 3.0, sugar: 5.0, sodium: 120 };
 // Where the full penalty is reached (NHS "high" threshold)
-const HIGH_THRESHOLD = { calories: 400, fat: 17.5, sugar: 22.5, sodium: 600 };
-const MAX_PENALTY = { calories: 25, fat: 25, sugar: 20, sodium: 15 };
+export const HIGH_THRESHOLD = { calories: 400, fat: 17.5, sugar: 22.5, sodium: 600 };
+export const MAX_PENALTY = { calories: 25, fat: 25, sugar: 20, sodium: 15 };
 
 // Foods whose fat is mostly beneficial (omega-3, monounsaturated). Without this,
 // grilled salmon is penalised like deep-fried food.
@@ -23,7 +23,7 @@ const HEALTHY_FAT_CLASSES = new Set([
   'scallops', 'crab_cakes', 'oysters', 'mussels',
   'eggs_benedict', 'omelette',
 ]);
-const HEALTHY_FAT_BONUS = 15;
+export const HEALTHY_FAT_BONUS = 15;
 
 const CATEGORIES = [
   [80, 'Very Healthy'],

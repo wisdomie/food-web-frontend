@@ -64,3 +64,19 @@ export function weeklyStats(meals, now = new Date()) {
     average_healthiness: averageHealthiness(weekMeals),
   };
 }
+
+/**
+ * Consecutive days with at least one logged meal, ending today (or yesterday,
+ * so the streak isn't lost before today's first meal is logged).
+ */
+export function loggingStreak(meals, now = new Date()) {
+  const logged = new Set(meals.map((m) => dayKey(m.logged_at)));
+  const day = new Date(now);
+  if (!logged.has(dayKey(day))) day.setDate(day.getDate() - 1);
+  let streak = 0;
+  while (logged.has(dayKey(day))) {
+    streak += 1;
+    day.setDate(day.getDate() - 1);
+  }
+  return streak;
+}
