@@ -57,6 +57,8 @@ function CaloriesCard({ analysis, portionLabel }) {
 function PortionCard({ foodClass, grams, onChange }) {
   const { options } = portionOptions(foodClass);
   const clamp = (g) => Math.max(MIN_GRAMS, Math.min(MAX_GRAMS, g));
+  // Several presets can share a weight; highlight only the first match
+  const selected = options.findIndex((p) => Math.round(p.grams) === grams);
   return (
     <section className="card">
       <div className="card-head">
@@ -64,12 +66,12 @@ function PortionCard({ foodClass, grams, onChange }) {
         <span className="muted small">Adjust to match your plate</span>
       </div>
       <div className="portion-chips" role="group" aria-label="Portion presets">
-        {options.map((p) => (
+        {options.map((p, i) => (
           <button
             key={`${p.description}-${p.grams}`}
             type="button"
             className="chip"
-            aria-pressed={Math.round(p.grams) === grams}
+            aria-pressed={i === selected}
             onClick={() => onChange(Math.round(p.grams))}
           >
             {p.description}<span className="chip-sub">{Math.round(p.grams)} g</span>
