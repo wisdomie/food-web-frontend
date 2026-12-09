@@ -9,6 +9,8 @@ nutrition comes from a bundled USDA FoodData Central snapshot, and your profile,
 meal log and chats are stored in your browser's localStorage. Photos never leave
 the device.
 
+**Live demo:** https://food-web-frontend-orpin.vercel.app
+
 The model, nutrition mapping and scoring come from the
 [food-recognition-nutrition](https://github.com/wisdomie/food-recognition-nutrition)
 notebooks.
